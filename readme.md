@@ -2,10 +2,6 @@
 
 Basic Django eCommerce website with guest checkout and PayPal integration.
 
-## Tutorial Reference
-
-This project is part of the tutorial video: https://youtu.be/_ELCMngbM0E?si=H7fSY5JRmwoR-V21
-
 ## Setup
 
 1. Clone this repo:
