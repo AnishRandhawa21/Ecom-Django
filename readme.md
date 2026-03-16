@@ -36,6 +36,6 @@ Basic Django eCommerce website with guest checkout and PayPal integration.
    ```
 7. Visit the app at http://127.0.0.1:8000/
 
-## Screenshot
+## Screenshot ##
 
 <img src="./static/images/demo.png" alt="Django eCommerce demo screenshot"/>
